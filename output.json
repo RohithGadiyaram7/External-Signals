@@ -1,0 +1,1402 @@
+[
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T06:25:01.698394+00:00",
+    "geo": "Bangalore",
+    "entity_id": "bangalore_cluster",
+    "domain": "RAN",
+    "name": "call_drop",
+    "value": 1,
+    "severity": "medium",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T06:18:01.698394+00:00",
+    "geo": "Pune",
+    "entity_id": "pune_cluster",
+    "domain": "RAN",
+    "name": "slow_internet",
+    "value": 1,
+    "severity": "low",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T06:06:01.698394+00:00",
+    "geo": "Delhi",
+    "entity_id": "delhi_cluster",
+    "domain": "RAN",
+    "name": "no_signal",
+    "value": 1,
+    "severity": "high",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T06:22:01.698394+00:00",
+    "geo": "Hyderabad",
+    "entity_id": "hyderabad_cluster",
+    "domain": "RAN",
+    "name": "slow_internet",
+    "value": 1,
+    "severity": "low",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T06:13:01.698394+00:00",
+    "geo": "Bangalore",
+    "entity_id": "bangalore_cluster",
+    "domain": "RAN",
+    "name": "slow_internet",
+    "value": 1,
+    "severity": "low",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T05:30:01.698394+00:00",
+    "geo": "Pune",
+    "entity_id": "pune_cluster",
+    "domain": "RAN",
+    "name": "call_drop",
+    "value": 1,
+    "severity": "medium",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T06:29:01.698394+00:00",
+    "geo": "Delhi",
+    "entity_id": "delhi_cluster",
+    "domain": "RAN",
+    "name": "slow_internet",
+    "value": 1,
+    "severity": "low",
+    "tags": {
+      "category": "user_complaint",
+      "spike": true
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T06:22:01.698394+00:00",
+    "geo": "Mumbai",
+    "entity_id": "mumbai_cluster",
+    "domain": "RAN",
+    "name": "no_signal",
+    "value": 1,
+    "severity": "high",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T06:18:01.698394+00:00",
+    "geo": "Mumbai",
+    "entity_id": "mumbai_cluster",
+    "domain": "RAN",
+    "name": "slow_internet",
+    "value": 1,
+    "severity": "low",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T06:16:01.698394+00:00",
+    "geo": "Pune",
+    "entity_id": "pune_cluster",
+    "domain": "RAN",
+    "name": "no_signal",
+    "value": 1,
+    "severity": "high",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T05:41:01.698394+00:00",
+    "geo": "Delhi",
+    "entity_id": "delhi_cluster",
+    "domain": "RAN",
+    "name": "no_signal",
+    "value": 1,
+    "severity": "high",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T06:05:01.698394+00:00",
+    "geo": "Bangalore",
+    "entity_id": "bangalore_cluster",
+    "domain": "RAN",
+    "name": "call_drop",
+    "value": 1,
+    "severity": "medium",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T06:02:01.698394+00:00",
+    "geo": "Delhi",
+    "entity_id": "delhi_cluster",
+    "domain": "RAN",
+    "name": "no_signal",
+    "value": 1,
+    "severity": "high",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T05:45:01.698394+00:00",
+    "geo": "Bangalore",
+    "entity_id": "bangalore_cluster",
+    "domain": "RAN",
+    "name": "call_drop",
+    "value": 1,
+    "severity": "medium",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T05:43:01.698394+00:00",
+    "geo": "Hyderabad",
+    "entity_id": "hyderabad_cluster",
+    "domain": "RAN",
+    "name": "no_signal",
+    "value": 1,
+    "severity": "high",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T06:06:01.698394+00:00",
+    "geo": "Pune",
+    "entity_id": "pune_cluster",
+    "domain": "RAN",
+    "name": "call_drop",
+    "value": 1,
+    "severity": "medium",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T06:03:01.698394+00:00",
+    "geo": "Mumbai",
+    "entity_id": "mumbai_cluster",
+    "domain": "RAN",
+    "name": "no_signal",
+    "value": 1,
+    "severity": "high",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T05:49:01.698394+00:00",
+    "geo": "Hyderabad",
+    "entity_id": "hyderabad_cluster",
+    "domain": "RAN",
+    "name": "call_drop",
+    "value": 1,
+    "severity": "medium",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T05:42:01.698394+00:00",
+    "geo": "Bangalore",
+    "entity_id": "bangalore_cluster",
+    "domain": "RAN",
+    "name": "call_drop",
+    "value": 1,
+    "severity": "medium",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T05:38:01.698394+00:00",
+    "geo": "Pune",
+    "entity_id": "pune_cluster",
+    "domain": "RAN",
+    "name": "call_drop",
+    "value": 1,
+    "severity": "medium",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T06:08:01.698394+00:00",
+    "geo": "Mumbai",
+    "entity_id": "mumbai_cluster",
+    "domain": "RAN",
+    "name": "slow_internet",
+    "value": 1,
+    "severity": "low",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T06:22:01.698394+00:00",
+    "geo": "Bangalore",
+    "entity_id": "bangalore_cluster",
+    "domain": "RAN",
+    "name": "slow_internet",
+    "value": 1,
+    "severity": "low",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T06:19:01.698394+00:00",
+    "geo": "Mumbai",
+    "entity_id": "mumbai_cluster",
+    "domain": "RAN",
+    "name": "no_signal",
+    "value": 1,
+    "severity": "high",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T06:23:01.698394+00:00",
+    "geo": "Delhi",
+    "entity_id": "delhi_cluster",
+    "domain": "RAN",
+    "name": "no_signal",
+    "value": 1,
+    "severity": "high",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T06:28:01.698394+00:00",
+    "geo": "Delhi",
+    "entity_id": "delhi_cluster",
+    "domain": "RAN",
+    "name": "no_signal",
+    "value": 1,
+    "severity": "high",
+    "tags": {
+      "category": "user_complaint",
+      "spike": true
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T06:13:01.698394+00:00",
+    "geo": "Hyderabad",
+    "entity_id": "hyderabad_cluster",
+    "domain": "RAN",
+    "name": "no_signal",
+    "value": 1,
+    "severity": "high",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T05:32:01.698394+00:00",
+    "geo": "Bangalore",
+    "entity_id": "bangalore_cluster",
+    "domain": "RAN",
+    "name": "slow_internet",
+    "value": 1,
+    "severity": "low",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T06:21:01.698394+00:00",
+    "geo": "Hyderabad",
+    "entity_id": "hyderabad_cluster",
+    "domain": "RAN",
+    "name": "call_drop",
+    "value": 1,
+    "severity": "medium",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T06:16:01.698394+00:00",
+    "geo": "Mumbai",
+    "entity_id": "mumbai_cluster",
+    "domain": "RAN",
+    "name": "slow_internet",
+    "value": 1,
+    "severity": "low",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T05:39:01.698394+00:00",
+    "geo": "Delhi",
+    "entity_id": "delhi_cluster",
+    "domain": "RAN",
+    "name": "call_drop",
+    "value": 1,
+    "severity": "medium",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T05:53:01.698394+00:00",
+    "geo": "Hyderabad",
+    "entity_id": "hyderabad_cluster",
+    "domain": "RAN",
+    "name": "no_signal",
+    "value": 1,
+    "severity": "high",
+    "tags": {
+      "category": "user_complaint",
+      "spike": true
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T05:57:01.698394+00:00",
+    "geo": "Pune",
+    "entity_id": "pune_cluster",
+    "domain": "RAN",
+    "name": "call_drop",
+    "value": 1,
+    "severity": "medium",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T06:18:01.698394+00:00",
+    "geo": "Hyderabad",
+    "entity_id": "hyderabad_cluster",
+    "domain": "RAN",
+    "name": "slow_internet",
+    "value": 1,
+    "severity": "low",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T06:28:01.698394+00:00",
+    "geo": "Delhi",
+    "entity_id": "delhi_cluster",
+    "domain": "RAN",
+    "name": "call_drop",
+    "value": 1,
+    "severity": "medium",
+    "tags": {
+      "category": "user_complaint",
+      "spike": true
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T06:19:01.698394+00:00",
+    "geo": "Pune",
+    "entity_id": "pune_cluster",
+    "domain": "RAN",
+    "name": "call_drop",
+    "value": 1,
+    "severity": "medium",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T05:34:01.698394+00:00",
+    "geo": "Delhi",
+    "entity_id": "delhi_cluster",
+    "domain": "RAN",
+    "name": "no_signal",
+    "value": 1,
+    "severity": "high",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T05:54:01.698394+00:00",
+    "geo": "Hyderabad",
+    "entity_id": "hyderabad_cluster",
+    "domain": "RAN",
+    "name": "call_drop",
+    "value": 1,
+    "severity": "medium",
+    "tags": {
+      "category": "user_complaint",
+      "spike": true
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T05:55:01.698394+00:00",
+    "geo": "Bangalore",
+    "entity_id": "bangalore_cluster",
+    "domain": "RAN",
+    "name": "no_signal",
+    "value": 1,
+    "severity": "high",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T05:36:01.698394+00:00",
+    "geo": "Bangalore",
+    "entity_id": "bangalore_cluster",
+    "domain": "RAN",
+    "name": "no_signal",
+    "value": 1,
+    "severity": "high",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T06:11:01.698394+00:00",
+    "geo": "Hyderabad",
+    "entity_id": "hyderabad_cluster",
+    "domain": "RAN",
+    "name": "call_drop",
+    "value": 1,
+    "severity": "medium",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T06:04:01.698394+00:00",
+    "geo": "Hyderabad",
+    "entity_id": "hyderabad_cluster",
+    "domain": "RAN",
+    "name": "no_signal",
+    "value": 1,
+    "severity": "high",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T06:06:01.698394+00:00",
+    "geo": "Bangalore",
+    "entity_id": "bangalore_cluster",
+    "domain": "RAN",
+    "name": "call_drop",
+    "value": 1,
+    "severity": "medium",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T05:44:01.698394+00:00",
+    "geo": "Delhi",
+    "entity_id": "delhi_cluster",
+    "domain": "RAN",
+    "name": "slow_internet",
+    "value": 1,
+    "severity": "low",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T06:20:01.698394+00:00",
+    "geo": "Bangalore",
+    "entity_id": "bangalore_cluster",
+    "domain": "RAN",
+    "name": "call_drop",
+    "value": 1,
+    "severity": "medium",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T05:50:01.698394+00:00",
+    "geo": "Hyderabad",
+    "entity_id": "hyderabad_cluster",
+    "domain": "RAN",
+    "name": "call_drop",
+    "value": 1,
+    "severity": "medium",
+    "tags": {
+      "category": "user_complaint",
+      "spike": true
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T05:45:01.698394+00:00",
+    "geo": "Delhi",
+    "entity_id": "delhi_cluster",
+    "domain": "RAN",
+    "name": "no_signal",
+    "value": 1,
+    "severity": "high",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T05:32:01.698394+00:00",
+    "geo": "Mumbai",
+    "entity_id": "mumbai_cluster",
+    "domain": "RAN",
+    "name": "slow_internet",
+    "value": 1,
+    "severity": "low",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T06:26:01.698394+00:00",
+    "geo": "Pune",
+    "entity_id": "pune_cluster",
+    "domain": "RAN",
+    "name": "call_drop",
+    "value": 1,
+    "severity": "medium",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T05:53:01.698394+00:00",
+    "geo": "Hyderabad",
+    "entity_id": "hyderabad_cluster",
+    "domain": "RAN",
+    "name": "slow_internet",
+    "value": 1,
+    "severity": "low",
+    "tags": {
+      "category": "user_complaint",
+      "spike": true
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T05:52:01.698394+00:00",
+    "geo": "Delhi",
+    "entity_id": "delhi_cluster",
+    "domain": "RAN",
+    "name": "slow_internet",
+    "value": 1,
+    "severity": "low",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T06:12:01.698394+00:00",
+    "geo": "Hyderabad",
+    "entity_id": "hyderabad_cluster",
+    "domain": "RAN",
+    "name": "slow_internet",
+    "value": 1,
+    "severity": "low",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T05:53:01.698394+00:00",
+    "geo": "Hyderabad",
+    "entity_id": "hyderabad_cluster",
+    "domain": "RAN",
+    "name": "no_signal",
+    "value": 1,
+    "severity": "high",
+    "tags": {
+      "category": "user_complaint",
+      "spike": true
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T05:40:01.698394+00:00",
+    "geo": "Pune",
+    "entity_id": "pune_cluster",
+    "domain": "RAN",
+    "name": "slow_internet",
+    "value": 1,
+    "severity": "low",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T05:56:01.698394+00:00",
+    "geo": "Delhi",
+    "entity_id": "delhi_cluster",
+    "domain": "RAN",
+    "name": "call_drop",
+    "value": 1,
+    "severity": "medium",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T05:37:01.698394+00:00",
+    "geo": "Hyderabad",
+    "entity_id": "hyderabad_cluster",
+    "domain": "RAN",
+    "name": "slow_internet",
+    "value": 1,
+    "severity": "low",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T06:24:01.698394+00:00",
+    "geo": "Pune",
+    "entity_id": "pune_cluster",
+    "domain": "RAN",
+    "name": "no_signal",
+    "value": 1,
+    "severity": "high",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T05:40:01.698394+00:00",
+    "geo": "Mumbai",
+    "entity_id": "mumbai_cluster",
+    "domain": "RAN",
+    "name": "call_drop",
+    "value": 1,
+    "severity": "medium",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T06:06:01.698394+00:00",
+    "geo": "Bangalore",
+    "entity_id": "bangalore_cluster",
+    "domain": "RAN",
+    "name": "slow_internet",
+    "value": 1,
+    "severity": "low",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T05:39:01.698394+00:00",
+    "geo": "Hyderabad",
+    "entity_id": "hyderabad_cluster",
+    "domain": "RAN",
+    "name": "no_signal",
+    "value": 1,
+    "severity": "high",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T06:28:01.698394+00:00",
+    "geo": "Pune",
+    "entity_id": "pune_cluster",
+    "domain": "RAN",
+    "name": "slow_internet",
+    "value": 1,
+    "severity": "low",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T05:59:01.698394+00:00",
+    "geo": "Hyderabad",
+    "entity_id": "hyderabad_cluster",
+    "domain": "RAN",
+    "name": "slow_internet",
+    "value": 1,
+    "severity": "low",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T06:29:01.698394+00:00",
+    "geo": "Hyderabad",
+    "entity_id": "hyderabad_cluster",
+    "domain": "RAN",
+    "name": "call_drop",
+    "value": 1,
+    "severity": "medium",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T06:06:01.698394+00:00",
+    "geo": "Mumbai",
+    "entity_id": "mumbai_cluster",
+    "domain": "RAN",
+    "name": "no_signal",
+    "value": 1,
+    "severity": "high",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T06:04:01.698394+00:00",
+    "geo": "Delhi",
+    "entity_id": "delhi_cluster",
+    "domain": "RAN",
+    "name": "slow_internet",
+    "value": 1,
+    "severity": "low",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T06:22:01.698394+00:00",
+    "geo": "Bangalore",
+    "entity_id": "bangalore_cluster",
+    "domain": "RAN",
+    "name": "slow_internet",
+    "value": 1,
+    "severity": "low",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T06:03:01.698394+00:00",
+    "geo": "Hyderabad",
+    "entity_id": "hyderabad_cluster",
+    "domain": "RAN",
+    "name": "slow_internet",
+    "value": 1,
+    "severity": "low",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T05:38:01.698394+00:00",
+    "geo": "Pune",
+    "entity_id": "pune_cluster",
+    "domain": "RAN",
+    "name": "slow_internet",
+    "value": 1,
+    "severity": "low",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T05:56:01.698394+00:00",
+    "geo": "Pune",
+    "entity_id": "pune_cluster",
+    "domain": "RAN",
+    "name": "call_drop",
+    "value": 1,
+    "severity": "medium",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T06:30:01.698394+00:00",
+    "geo": "Hyderabad",
+    "entity_id": "hyderabad_cluster",
+    "domain": "RAN",
+    "name": "slow_internet",
+    "value": 1,
+    "severity": "low",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T05:48:01.698394+00:00",
+    "geo": "Hyderabad",
+    "entity_id": "hyderabad_cluster",
+    "domain": "RAN",
+    "name": "call_drop",
+    "value": 1,
+    "severity": "medium",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T05:40:01.698394+00:00",
+    "geo": "Delhi",
+    "entity_id": "delhi_cluster",
+    "domain": "RAN",
+    "name": "slow_internet",
+    "value": 1,
+    "severity": "low",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T05:45:01.698394+00:00",
+    "geo": "Pune",
+    "entity_id": "pune_cluster",
+    "domain": "RAN",
+    "name": "call_drop",
+    "value": 1,
+    "severity": "medium",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T06:04:01.698394+00:00",
+    "geo": "Pune",
+    "entity_id": "pune_cluster",
+    "domain": "RAN",
+    "name": "no_signal",
+    "value": 1,
+    "severity": "high",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T05:44:01.698394+00:00",
+    "geo": "Bangalore",
+    "entity_id": "bangalore_cluster",
+    "domain": "RAN",
+    "name": "no_signal",
+    "value": 1,
+    "severity": "high",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T05:43:01.698394+00:00",
+    "geo": "Pune",
+    "entity_id": "pune_cluster",
+    "domain": "RAN",
+    "name": "slow_internet",
+    "value": 1,
+    "severity": "low",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T05:30:01.698394+00:00",
+    "geo": "Pune",
+    "entity_id": "pune_cluster",
+    "domain": "RAN",
+    "name": "call_drop",
+    "value": 1,
+    "severity": "medium",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T05:46:01.698394+00:00",
+    "geo": "Delhi",
+    "entity_id": "delhi_cluster",
+    "domain": "RAN",
+    "name": "call_drop",
+    "value": 1,
+    "severity": "medium",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T06:04:01.698394+00:00",
+    "geo": "Hyderabad",
+    "entity_id": "hyderabad_cluster",
+    "domain": "RAN",
+    "name": "no_signal",
+    "value": 1,
+    "severity": "high",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T05:49:01.698394+00:00",
+    "geo": "Bangalore",
+    "entity_id": "bangalore_cluster",
+    "domain": "RAN",
+    "name": "no_signal",
+    "value": 1,
+    "severity": "high",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T06:17:01.698394+00:00",
+    "geo": "Hyderabad",
+    "entity_id": "hyderabad_cluster",
+    "domain": "RAN",
+    "name": "slow_internet",
+    "value": 1,
+    "severity": "low",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T06:05:01.698394+00:00",
+    "geo": "Delhi",
+    "entity_id": "delhi_cluster",
+    "domain": "RAN",
+    "name": "call_drop",
+    "value": 1,
+    "severity": "medium",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T06:23:01.698394+00:00",
+    "geo": "Delhi",
+    "entity_id": "delhi_cluster",
+    "domain": "RAN",
+    "name": "no_signal",
+    "value": 1,
+    "severity": "high",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T05:53:01.698394+00:00",
+    "geo": "Hyderabad",
+    "entity_id": "hyderabad_cluster",
+    "domain": "RAN",
+    "name": "no_signal",
+    "value": 1,
+    "severity": "high",
+    "tags": {
+      "category": "user_complaint",
+      "spike": true
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T06:02:01.698394+00:00",
+    "geo": "Delhi",
+    "entity_id": "delhi_cluster",
+    "domain": "RAN",
+    "name": "slow_internet",
+    "value": 1,
+    "severity": "low",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T05:32:01.698394+00:00",
+    "geo": "Delhi",
+    "entity_id": "delhi_cluster",
+    "domain": "RAN",
+    "name": "no_signal",
+    "value": 1,
+    "severity": "high",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T06:29:01.698394+00:00",
+    "geo": "Delhi",
+    "entity_id": "delhi_cluster",
+    "domain": "RAN",
+    "name": "no_signal",
+    "value": 1,
+    "severity": "high",
+    "tags": {
+      "category": "user_complaint",
+      "spike": true
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T05:39:01.698394+00:00",
+    "geo": "Delhi",
+    "entity_id": "delhi_cluster",
+    "domain": "RAN",
+    "name": "no_signal",
+    "value": 1,
+    "severity": "high",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T05:40:01.698394+00:00",
+    "geo": "Mumbai",
+    "entity_id": "mumbai_cluster",
+    "domain": "RAN",
+    "name": "slow_internet",
+    "value": 1,
+    "severity": "low",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T05:46:01.698394+00:00",
+    "geo": "Hyderabad",
+    "entity_id": "hyderabad_cluster",
+    "domain": "RAN",
+    "name": "no_signal",
+    "value": 1,
+    "severity": "high",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T06:13:01.698394+00:00",
+    "geo": "Delhi",
+    "entity_id": "delhi_cluster",
+    "domain": "RAN",
+    "name": "no_signal",
+    "value": 1,
+    "severity": "high",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T06:23:01.698394+00:00",
+    "geo": "Pune",
+    "entity_id": "pune_cluster",
+    "domain": "RAN",
+    "name": "no_signal",
+    "value": 1,
+    "severity": "high",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T05:48:01.698394+00:00",
+    "geo": "Mumbai",
+    "entity_id": "mumbai_cluster",
+    "domain": "RAN",
+    "name": "slow_internet",
+    "value": 1,
+    "severity": "low",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T05:52:01.698394+00:00",
+    "geo": "Hyderabad",
+    "entity_id": "hyderabad_cluster",
+    "domain": "RAN",
+    "name": "slow_internet",
+    "value": 1,
+    "severity": "low",
+    "tags": {
+      "category": "user_complaint",
+      "spike": true
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T05:57:01.698394+00:00",
+    "geo": "Bangalore",
+    "entity_id": "bangalore_cluster",
+    "domain": "RAN",
+    "name": "call_drop",
+    "value": 1,
+    "severity": "medium",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T06:27:01.698394+00:00",
+    "geo": "Pune",
+    "entity_id": "pune_cluster",
+    "domain": "RAN",
+    "name": "no_signal",
+    "value": 1,
+    "severity": "high",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T06:15:01.698394+00:00",
+    "geo": "Bangalore",
+    "entity_id": "bangalore_cluster",
+    "domain": "RAN",
+    "name": "slow_internet",
+    "value": 1,
+    "severity": "low",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T05:33:01.698394+00:00",
+    "geo": "Bangalore",
+    "entity_id": "bangalore_cluster",
+    "domain": "RAN",
+    "name": "call_drop",
+    "value": 1,
+    "severity": "medium",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T05:49:01.698394+00:00",
+    "geo": "Delhi",
+    "entity_id": "delhi_cluster",
+    "domain": "RAN",
+    "name": "call_drop",
+    "value": 1,
+    "severity": "medium",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T05:37:01.698394+00:00",
+    "geo": "Bangalore",
+    "entity_id": "bangalore_cluster",
+    "domain": "RAN",
+    "name": "no_signal",
+    "value": 1,
+    "severity": "high",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  },
+  {
+    "event_type": "external",
+    "timestamp": "2026-04-21T05:50:01.698394+00:00",
+    "geo": "Delhi",
+    "entity_id": "delhi_cluster",
+    "domain": "RAN",
+    "name": "slow_internet",
+    "value": 1,
+    "severity": "low",
+    "tags": {
+      "category": "user_complaint",
+      "spike": false
+    }
+  }
+]
